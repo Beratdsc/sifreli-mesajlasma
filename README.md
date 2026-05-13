@@ -24,9 +24,7 @@ Bu proje, **Sezar Şifresi** algoritması kullanarak iki kullanıcının ağ üz
 - **socket** — Ağ iletişimi
 - **threading** — Eşzamanlı işlem
 - **os** — Sistem komutları
-
-## 🚀 Nasıl Çalıştırılır?
-
+- 
 ### Gereksinimler
 - Python 3.6 veya üzeri
 
@@ -35,9 +33,8 @@ Bu proje, **Sezar Şifresi** algoritması kullanarak iki kullanıcının ağ üz
 1. Bu repoyu indir: git clone https://github.com/beratdsc/sifreli-mesajlasma.git
 cd sifreli-mesajlasma
 2.2. İki ayrı terminal aç.
-
-3. **Birinci terminalde** sunucuyu başlat:python sunucu.py
-4. **İkinci terminalde** istemciyi başlat:python istemci.py
+3. **Birinci terminalde** sunucuyu başlat:odevhost_gui.py
+4. **İkinci terminalde** istemciyi başlat:odevistemci_gui.py
 5. Artık mesajlaşabilirsiniz! Çıkmak için `cikis` yazın.
 
 ## 🔐 Şifreleme Mantığı
